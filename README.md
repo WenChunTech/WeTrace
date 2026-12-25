@@ -7,6 +7,7 @@
 - 包名：`com.wetrace.app`
 - 最低系统：Android 10（API 29）
 - 技术栈：Kotlin、Jetpack Compose、Material 3、Navigation Compose、DataStore、SQLCipher for Android、Coroutines；媒体服务器为 Go（仅标准库）
+- 官网：[https://wetrace.paas.cc.cd/](https://wetrace.paas.cc.cd/)
 - 下载：[GitHub Releases](https://github.com/WenChunTech/WeTrace/releases/latest)（提供 APK 下载）
 
 > **说明**：本仓库不包含解密相关实现，详见下文「开源范围与解密模块」。
