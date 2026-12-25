@@ -852,18 +852,23 @@ code { font-family: var(--font-mono); font-size: .9em; }
   color: var(--paper);
   box-shadow: var(--shadow-lg);
 }
+.download-main,
+.install-card { min-width: 0; }
 .download-brand {
   display: flex;
   align-items: center;
   gap: 16px;
   margin-bottom: 18px;
+  min-width: 0;
 }
-.download-brand img { border-radius: 16px; box-shadow: 0 10px 24px rgba(0, 0, 0, .25); }
+.download-brand > div { min-width: 0; }
+.download-brand img { border-radius: 16px; box-shadow: 0 10px 24px rgba(0, 0, 0, .25); flex-shrink: 0; }
 .download-brand .eyebrow { margin-bottom: 6px; }
 .download-brand h2 {
   margin: 0;
   font-size: clamp(1.6rem, 2.8vw, 2.15rem);
   letter-spacing: -.02em;
+  overflow-wrap: anywhere;
 }
 .download-brand h2 span {
   font-size: .72em;
@@ -902,9 +907,11 @@ code { font-family: var(--font-mono); font-size: .9em; }
   font-size: .74rem;
   color: var(--mint);
   word-break: break-all;
+  overflow-wrap: anywhere;
   background: rgba(0, 0, 0, .18);
   padding: 5px 8px;
   border-radius: 7px;
+  max-width: 100%;
 }
 .copy-btn {
   border: 1px solid rgba(255, 255, 255, .24);
@@ -1094,8 +1101,8 @@ code { font-family: var(--font-mono); font-size: .9em; }
   .download-brand { gap: 12px; }
   .download-brand img { width: 46px; height: 46px; }
   .download-meta { grid-template-columns: 1fr; }
-  .download-actions .btn { width: 100%; }
-  .download-note { width: 100%; text-align: center; }
+  .download-actions .btn { width: 100%; max-width: 100%; white-space: normal; }
+  .download-note { width: 100%; text-align: center; line-height: 1.6; }
   .faq-list details { padding: 0 16px; }
   .footer-inner { grid-template-columns: 1fr; gap: 18px; }
   .footer-nav { justify-content: flex-start; }
