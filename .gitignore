@@ -1,0 +1,24 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+app/build
+
+# 解密相关实现与测试（不纳入版本控制）
+/app/src/private/
+/app/src/privateTest/
+/tools/generate_demo_assets.py
+/app/src/debug/assets/demo/snapshot.db*
+/app/src/debug/assets/demo/KeyInfo.bin
+/app/src/debug/assets/demo/auth_info_key_prefs.xml
+/app/src/debug/assets/demo/system_config_prefs.xml
+/app/src/debug/assets/demo/media/emoji/
+
+# 官网部署产物（APK 由构建产物单独上传）
+/website/download/

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<lint>
+    <!--
+      自适应图标（<adaptive-icon>）必须放在带 v26 限定符的目录中，否则 AAPT2 无法链接；
+      minSdk 29 下该目录仍不可省略，因此仅忽略这一条“目录版本限定符冗余”提示。
+    -->
+    <issue id="ObsoleteSdkInt">
+        <ignore path="src/main/res/mipmap-anydpi-v26" />
+    </issue>
+
+    <!--
+      第三方预编译库 app/libs/silkdecoder.aar 的 arm64-v8a libdecoder.so 为 4 KB 段对齐，
+      仓库中没有其源码，无法在本项目内重编为 16 KB 对齐；已在 README「已知限制」中说明。
+    -->
+    <issue id="Aligned16KB" severity="ignore" />
+
+    <!--
+      以下两项是“有更新版本可用”的提示，不是代码质量检查：
+      - Compose BOM 2026.12.00 要求 compileSdk 37.1+，本机仅安装 android-37.0；
+      - Kotlin 2.5.0 需与 Compose 编译器 / AGP 同步升级，当前保持已验证的 2.4.21。
+      升级 SDK 平台后再统一升级依赖。
+    -->
+    <issue id="GradleDependency" severity="ignore" />
+    <issue id="NewerVersionAvailable" severity="ignore" />
+</lint>

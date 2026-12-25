@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>微迹 WeTrace · 把聊天记录留在自己手里</title>
+  <meta name="description" content="微迹 WeTrace 是一款面向已 root Android 手机的本地微信聊天记录检索、归档与导出工具。只读导入、全局搜索，支持 HTML / SVG / Excel / CSV / PNG 长图导出。">
+  <meta name="theme-color" content="#0A473B">
+  <meta property="og:title" content="微迹 WeTrace · 把聊天记录留在自己手里">
+  <meta property="og:description" content="本地微信聊天记录检索、归档与多格式导出工具，只读、离线可用。">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="微迹 WeTrace 首页">
+        <img src="assets/logo.svg" alt="" width="36" height="36">
+        <span class="brand-text">微迹 <span>WeTrace</span></span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a href="#features">功能</a>
+        <a href="#formats">导出</a>
+        <a href="#privacy">隐私</a>
+        <a href="#opensource">开源</a>
+        <a href="#faq">常见问题</a>
+      </nav>
+      <div class="header-actions">
+        <a class="ghost-link" href="https://github.com/WenChunTech/WeTrace" target="_blank" rel="noopener noreferrer" aria-label="GitHub 仓库">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.7 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .96-.31 3.15 1.18a10.9 10.9 0 0 1 5.74 0c2.19-1.49 3.15-1.18 3.15-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.68.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+          <span>GitHub</span>
+        </a>
+        <a class="btn btn-small btn-primary" href="#download">下载 App</a>
+        <button class="nav-toggle" type="button" aria-label="展开菜单" aria-expanded="false" aria-controls="mobile-nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <a href="#features">功能</a>
+      <a href="#formats">导出</a>
+      <a href="#privacy">隐私</a>
+      <a href="#opensource">开源</a>
+      <a href="#faq">常见问题</a>
+      <a href="#download">下载 App</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="dot"></span>本地归档 · 只读访问 · 离线可用</p>
+          <h1>把聊天记录，<br><em>留在自己手里。</em></h1>
+          <p class="lead">微迹（WeTrace）是一款面向已 root Android 手机的微信聊天记录检索与归档工具。只读复制数据库快照，在应用私有目录内完成解密与索引，把重要对话整理成可搜索、可导出、可长期保存的本地档案。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-large" href="#download">
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 3a1 1 0 0 1 1 1v9.59l3.3-3.3a1 1 0 1 1 1.4 1.42l-5 5a1 1 0 0 1-1.4 0l-5-5a1 1 0 1 1 1.4-1.42l3.3 3.3V4a1 1 0 0 1 1-1Zm-7 15a1 1 0 0 1 1 1v1h12v-1a1 1 0 1 1 2 0v1.5A1.5 1.5 0 0 1 18.5 22h-13A1.5 1.5 0 0 1 4 20.5V20a1 1 0 0 1 1-1Z"/></svg>
+              下载 Android 版
+            </a>
+            <a class="btn btn-ghost btn-large" href="#features">了解功能</a>
+          </div>
+          <ul class="hero-meta" aria-label="应用信息">
+            <li><strong>v1.0.0</strong><span>当前版本</span></li>
+            <li><strong>12.6 MB</strong><span>安装包大小</span></li>
+            <li><strong>Android 10+</strong><span>最低系统</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-visual" aria-label="微迹应用界面示意">
+          <div class="glow" aria-hidden="true"></div>
+          <div class="float-card float-card-top">
+            <span class="float-icon float-icon-green">
+              <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M9.55 17.3 4.7 12.45l1.4-1.4 3.45 3.44 8.35-8.34 1.4 1.41-9.75 9.74Z"/></svg>
+            </span>
+            <div><strong>已索引 191 条消息</strong><small>8 个会话 · 仅保存在本机</small></div>
+          </div>
+          <div class="float-card float-card-bottom">
+            <span class="float-icon float-icon-amber">
+              <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M5 3h10l4 4v14H5V3Zm2 2v14h10V8h-3V5H7Zm2 6h6v1.6H9V11Zm0 3.4h6V16H9v-1.6Z"/></svg>
+            </span>
+            <div><strong>PNG 长图已导出</strong><small>保存至 Download/WeTrace</small></div>
+          </div>
+
+          <div class="phone" aria-hidden="true">
+            <div class="phone-screen">
+              <div class="phone-status"><span>9:44</span><span class="phone-status-icons"><i></i><i></i><i></i></span></div>
+              <div class="app-head">
+                <div>
+                  <h3>微迹</h3>
+                  <p>本机聊天档案</p>
+                </div>
+                <span class="app-gear">
+                  <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 8.5A3.5 3.5 0 1 0 12 15.5 3.5 3.5 0 0 0 12 8.5Zm8.3 4.9-.1.9c0 .3-.1.6-.2.8l1 1.2c.2.2.2.5 0 .7l-1.3 2.2c-.1.2-.4.3-.6.2l-1.4-.5c-.4.3-.8.5-1.2.7l-.2 1.5c-.1.3-.3.4-.5.4h-2.6c-.3 0-.5-.2-.5-.4l-.2-1.5c-.4-.2-.8-.4-1.2-.7l-1.4.5c-.2.1-.5 0-.6-.2L6.2 17c-.2-.2-.2-.5 0-.7l1-1.2c-.1-.2-.2-.5-.2-.8l-.1-.9c0-.3.1-.5.3-.6l1.4-.7c.1-.4.2-.8.4-1.1l-.5-1.4c-.1-.2 0-.5.2-.6l2.2-1.3c.2-.1.5-.1.7.1l1 1.1c.4-.2.8-.3 1.2-.4l.5-1.5c.1-.2.3-.4.5-.4h2.6c.3 0 .5.2.5.4l.2 1.5c.4.2.8.4 1.2.7l1.4-.5c.2-.1.5 0 .6.2l1.3 2.2c.2.2.2.5 0 .7l-1 1.2Z"/></svg>
+                </span>
+              </div>
+              <div class="app-stat">
+                <strong>191</strong>
+                <span>条消息 · 8 个会话</span>
+                <div class="app-range"><span>2026年11月1日 – 12月22日</span><b>演示数据</b></div>
+              </div>
+              <div class="app-search">
+                <svg viewBox="0 0 24 24" width="16" height="16"><path fill="currentColor" d="M10.5 4a6.5 6.5 0 1 0 4.03 11.6l4.44 4.43 1.4-1.41-4.43-4.44A6.5 6.5 0 0 0 10.5 4Zm0 2a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9Z"/></svg>
+                <span>搜索聊天记录…</span>
+                <em>全文</em>
+              </div>
+              <div class="app-section-title">
+                <strong>最近会话</strong>
+                <span>最新在前</span>
+              </div>
+              <div class="app-list">
+                <div class="app-chat">
+                  <span class="avatar avatar-green">苏</span>
+                  <div class="app-chat-body">
+                    <div class="app-chat-top"><strong>苏苏</strong><time>12月22日</time></div>
+                    <p>好嘞，下午见！</p>
+                  </div>
+                  <span class="count">31 条</span>
+                </div>
+                <div class="app-chat">
+                  <span class="avatar avatar-teal">陈</span>
+                  <div class="app-chat-body">
+                    <div class="app-chat-top"><strong>陈浩</strong><time>12月22日</time></div>
+                    <p>演示加油！</p>
+                  </div>
+                  <span class="count">36 条</span>
+                </div>
+                <div class="app-chat">
+                  <span class="avatar avatar-purple">群</span>
+                  <div class="app-chat-body">
+                    <div class="app-chat-top"><strong>微迹项目组 <em>群聊</em></strong><time>12月22日</time></div>
+                    <p>林悦｜产品：完美，下午评审…</p>
+                  </div>
+                  <span class="count count-unread">3</span>
+                </div>
+                <div class="app-chat">
+                  <span class="avatar avatar-amber">服</span>
+                  <div class="app-chat-body">
+                    <div class="app-chat-top"><strong>服务号 <em>1 个账号</em></strong><time>12月22日</time></div>
+                    <p>四川医保：门诊慢特病办理指南</p>
+                  </div>
+                  <span class="count">12 条</span>
+                </div>
+              </div>
+              <div class="app-tabbar">
+                <span class="active">
+                  <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M4 5h16v11H8l-4 4V5Zm2 2v8.17L7.17 14H18V7H6Z"/></svg>
+                  会话
+                </span>
+                <span>
+                  <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M10.5 4a6.5 6.5 0 1 0 4.03 11.6l4.44 4.43 1.4-1.41-4.43-4.44A6.5 6.5 0 0 0 10.5 4Zm0 2a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9Z"/></svg>
+                  搜索
+                </span>
+                <span>
+                  <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 3a1 1 0 0 1 1 1v9.59l3.3-3.3a1 1 0 1 1 1.4 1.42l-5 5a1 1 0 0 1-1.4 0l-5-5a1 1 0 1 1 1.4-1.42l3.3 3.3V4a1 1 0 0 1 1-1Zm-7 15a1 1 0 0 1 1 1v1h12v-1a1 1 0 1 1 2 0v1.5A1.5 1.5 0 0 1 18.5 22h-13A1.5 1.5 0 0 1 4 20.5V20a1 1 0 0 1 1-1Z"/></svg>
+                  导出
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <ul class="trust-strip" aria-label="核心特点">
+          <li><strong>只读访问</strong><span>不写入微信目录，不改动原始数据</span></li>
+          <li><strong>本地处理</strong><span>解密、索引与导出全部在本机完成</span></li>
+          <li><strong>5 种格式</strong><span>HTML / SVG / Excel / CSV / PNG</span></li>
+          <li><strong>文本不上传</strong><span>媒体服务器仅托管可选的非文本资源</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow eyebrow-dark"><span class="dot"></span>功能特性</p>
+          <h2>为长期保存聊天记录而设计</h2>
+          <p>从导入、检索到导出，每一步都以「只读、离线、可带走」为前提。</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <span class="feature-icon">
+              <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M12 2 4 5v6c0 5.05 3.41 9.76 8 11 4.59-1.24 8-5.95 8-11V5l-8-3Zm0 2.18L18 6.5V11c0 4.07-2.58 7.86-6 8.92C8.58 18.86 6 15.07 6 11V6.5l6-2.32Zm-1.05 11.5L7.6 12.33l1.4-1.4 1.95 1.94 4.05-4.04 1.4 1.41-5.45 5.44Z"/></svg>
+            </span>
+            <h3>只读导入，快照隔离</h3>
+            <p>通过 <code>su</code> 以只读方式复制微信数据库快照，所有解密、校验与导出都只作用于应用私有目录中的副本，不会写入或改动微信原始数据。</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon">
+              <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M10.5 4a6.5 6.5 0 1 0 4.03 11.6l4.44 4.43 1.4-1.41-4.43-4.44A6.5 6.5 0 0 0 10.5 4Zm0 2a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9Zm-1 2v1.7H7.8v1.6h1.7V13h1.6v-1.7h1.7v-1.6h-1.7V8h-1.6Z"/></svg>
+            </span>
+            <h3>全局搜索，一键定位</h3>
+            <p>聊天记录与联系人双模式检索，支持关键词高亮、消息类型与时间范围筛选、分页加载；点击结果直接定位到会话中的对应消息并高亮显示。</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon">
+              <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M5 3h10l4 4v14H5V3Zm2 2v14h10V8h-3V5H7Zm2 5h6v1.6H9V10Zm0 3.2h6v1.6H9v-1.6Zm0 3.2h4V18H9v-1.6Z"/></svg>
+            </span>
+            <h3>多格式完整导出</h3>
+            <p>HTML、SVG、Excel、CSV 与微信风格 PNG 长图，包含所选全部会话；超长文本、超出工作表行数与长图分页均不设上限，内容不截断。</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon">
+              <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M12 3c-4.97 0-9 3.58-9 8 0 2.2 1 4.19 2.62 5.61L5 21l4.12-2.06c.9.26 1.87.4 2.88.4 4.97 0 9-3.58 9-8s-4.03-8.34-9-8.34Zm0 2c3.86 0 7 2.86 7 6s-3.14 6-7 6c-.9 0-1.76-.15-2.56-.43l-.5-.17-2.2 1.1.3-2.13-.36-.36C5.2 14.24 5 12.66 5 11c0-3.14 3.14-6 7-6Z"/></svg>
+            </span>
+            <h3>丰富的消息类型</h3>
+            <p>文本、图片、语音（内置 SILK v3 解码）、视频、表情包、引用、小程序、链接、文件、聊天记录、红包等消息均按真实内容渲染与导出。</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon">
+              <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M4 5h16v2H4V5Zm0 6h16v2H4v-2Zm0 6h10v2H4v-2Zm12.5-2.5 4 4-4 4v-2.6h-3v-2.8h3v-2.6Z"/></svg>
+            </span>
+            <h3>导出预览与导出中心</h3>
+            <p>导出前先预览生成效果，预览不写入下载目录、不上传媒体；导出记录支持打开、分享、定位文件，也可批量清除记录或删除文件。</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon">
+              <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M7 3h10a3 3 0 0 1 3 3v12a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3Zm0 2a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V6a1 1 0 0 0-1-1H7Zm2 9h6v2H9v-2Zm0-4h6v2H9v-2Z"/></svg>
+            </span>
+            <h3>可选媒体服务器与后台上传</h3>
+            <p>可自建轻量 Go 媒体服务器托管头像、图片、语音、视频等非文本资源，导出文件改用远程地址渲染；支持后台上传与进度通知，聊天文本永不上传。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="formats">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow eyebrow-dark"><span class="dot"></span>导出格式</p>
+          <h2>一份归档，五种打开方式</h2>
+          <p>无论是长期存档、浏览器阅读、表格分析还是直接分享，都能找到合适的格式。</p>
+        </div>
+        <div class="format-grid">
+          <article class="format-card">
+            <span class="format-badge">HTML</span>
+            <h3>单文件网页</h3>
+            <p>响应式深浅色页面，内置会话切换与关键词搜索；支持远程媒体与原生音视频播放器，离线打开也完整可读。</p>
+          </article>
+          <article class="format-card">
+            <span class="format-badge">SVG</span>
+            <h3>矢量长图</h3>
+            <p>可缩放矢量长图，内嵌会话切换与搜索脚本，适合在浏览器中查看、缩放与打印。</p>
+          </article>
+          <article class="format-card">
+            <span class="format-badge">XLSX</span>
+            <h3>Excel 工作簿</h3>
+            <p>包含「聊天记录」与「会话概览」工作表，冻结表头、自动筛选、内嵌媒体缩略图，超长内容自动续行分表。</p>
+          </article>
+          <article class="format-card">
+            <span class="format-badge">CSV</span>
+            <h3>通用表格</h3>
+            <p>带 BOM 的 UTF-8 文本，RFC 4180 转义并防护公式注入，可用 Excel、WPS、Numbers 打开。</p>
+          </article>
+          <article class="format-card format-card-wide">
+            <span class="format-badge">PNG</span>
+            <h3>微信风格聊天长图</h3>
+            <p>包含品牌顶栏、头像、气泡、日期胶囊、内置表情、图片 / 视频封面 / 语音 / 文件 / 链接 / 引用等卡片；内容过长自动分页为多张长图，页数不设上限，适合直接分享或打印存档。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="privacy">
+      <div class="container">
+        <div class="privacy-panel">
+          <div class="privacy-copy">
+            <p class="eyebrow eyebrow-light"><span class="dot"></span>隐私承诺</p>
+            <h2>你的聊天记录，只属于你</h2>
+            <p>微迹不设账号、不上传聊天内容、不接入统计 SDK。所有检索与导出都在本机完成，归档文件保存在应用私有目录或系统下载目录中，由你自行保管。</p>
+            <ul class="privacy-list">
+              <li>
+                <span class="check"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M9.55 17.3 4.7 12.45l1.4-1.4 3.45 3.44 8.35-8.34 1.4 1.41-9.75 9.74Z"/></svg></span>
+                <div><strong>聊天文本永不上传</strong><span>媒体服务器仅托管头像、图片、语音、视频等非文本资源，且可随时关闭。</span></div>
+              </li>
+              <li>
+                <span class="check"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M9.55 17.3 4.7 12.45l1.4-1.4 3.45 3.44 8.35-8.34 1.4 1.41-9.75 9.74Z"/></svg></span>
+                <div><strong>关闭系统备份</strong><span><code>allowBackup=false</code> 并排除云备份与设备迁移，归档明文只保存在应用私有目录。</span></div>
+              </li>
+              <li>
+                <span class="check"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M9.55 17.3 4.7 12.45l1.4-1.4 3.45 3.44 8.35-8.34 1.4 1.41-9.75 9.74Z"/></svg></span>
+                <div><strong>临时文件及时清理</strong><span>导入完成或失败后删除临时快照；播放产生的缓存文件在退出后清理。</span></div>
+              </li>
+            </ul>
+          </div>
+          <div class="privacy-art" aria-hidden="true">
+            <div class="shield">
+              <svg viewBox="0 0 120 132" width="120" height="132">
+                <defs>
+                  <linearGradient id="shieldGrad" x1="18" y1="8" x2="102" y2="124" gradientUnits="userSpaceOnUse">
+                    <stop offset="0" stop-color="#8BD5BE"/>
+                    <stop offset="1" stop-color="#0F6B57"/>
+                  </linearGradient>
+                </defs>
+                <path d="M60 4 12 22v34c0 32.4 20.6 62.8 48 72 27.4-9.2 48-39.6 48-72V22L60 4Z" fill="url(#shieldGrad)" opacity=".95"/>
+                <path d="M60 18 26 31.2V56c0 25.2 15.4 49 34 57 18.6-8 34-31.8 34-57V31.2L60 18Z" fill="#0A473B" opacity=".5"/>
+                <path d="m42 64 13 13 24-26" fill="none" stroke="#F5F6F0" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div class="orbit orbit-1"></div>
+            <div class="orbit orbit-2"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="opensource">
+      <div class="container open-source">
+        <div class="open-copy">
+          <p class="eyebrow eyebrow-dark"><span class="dot"></span>开源说明</p>
+          <h2>框架开源，解密模块保持私有</h2>
+          <p>微迹的界面、搜索、导出引擎与 Go 媒体服务器已在 GitHub 开源，方便开发者学习 Jetpack Compose 实践与本地导出方案。出于合规与安全考虑，<strong>数据库解密、口令派生与加密表情解码等实现不随仓库分发</strong>。</p>
+          <p>仓库通过 Gradle 条件源码集自动切换：本地存在私有模块时使用完整实现；直接克隆仓库时使用占位实现，仍可正常编译、运行与通过 lint 检查。官网提供的安装包为包含完整功能的正式构建。</p>
+          <div class="open-actions">
+            <a class="btn btn-dark" href="https://github.com/WenChunTech/WeTrace" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.7 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .96-.31 3.15 1.18a10.9 10.9 0 0 1 5.74 0c2.19-1.49 3.15-1.18 3.15-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.68.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+              查看 GitHub 仓库
+            </a>
+          </div>
+        </div>
+        <div class="open-card" aria-label="开源仓库结构示意">
+          <div class="code-head"><span></span><span></span><span></span><em>app/src</em></div>
+          <pre><code>main/     界面、搜索、导出与媒体服务器
+stub/     解密模块占位实现（开源构建）
+private/  解密模块私有实现（.gitignore）
+debug/    调试演示资源
+server/   Go 媒体服务器</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <section class="section download-section" id="download">
+      <div class="container">
+        <div class="download-panel">
+          <div class="download-main">
+            <div class="download-brand">
+              <img src="assets/logo.svg" alt="" width="56" height="56">
+              <div>
+                <p class="eyebrow eyebrow-light"><span class="dot"></span>立即下载</p>
+                <h2>微迹 WeTrace <span>v1.0.0</span></h2>
+              </div>
+            </div>
+            <p class="download-desc">适用于已 root 的 Android 手机。下载安装后授予 root 权限即可只读导入微信聊天记录；未 root 设备可安装调试版体验演示数据。</p>
+            <div class="download-actions">
+              <a class="btn btn-light btn-large" href="https://github.com/WenChunTech/WeTrace/releases/latest/download/WeTrace-1.0.0.apk" id="download-apk">
+                <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 3a1 1 0 0 1 1 1v9.59l3.3-3.3a1 1 0 1 1 1.4 1.42l-5 5a1 1 0 0 1-1.4 0l-5-5a1 1 0 1 1 1.4-1.42l3.3 3.3V4a1 1 0 0 1 1-1Zm-7 15a1 1 0 0 1 1 1v1h12v-1a1 1 0 1 1 2 0v1.5A1.5 1.5 0 0 1 18.5 22h-13A1.5 1.5 0 0 1 4 20.5V20a1 1 0 0 1 1-1Z"/></svg>
+                从 GitHub Release 下载 APK · 12.6 MB
+              </a>
+              <a class="btn btn-ghost-dark btn-large" href="https://github.com/WenChunTech/WeTrace/releases/latest" target="_blank" rel="noopener noreferrer">查看发布页</a>
+              <span class="download-note">Android 10 及以上 · arm64 / armv7 / x86 / x86_64 · 文件托管于 GitHub Releases</span>
+            </div>
+            <dl class="download-meta">
+              <div><dt>版本</dt><dd>1.0.0（versionCode 1）</dd></div>
+              <div><dt>包名</dt><dd>com.wetrace.app</dd></div>
+              <div><dt>更新日期</dt><dd>2026-12-25</dd></div>
+              <div><dt>文件校验</dt><dd class="hash-row"><code id="apk-sha">777f2fd91d15a0bb8ada361c6a834c6c18745edb31d2c44171b63c0a62f5a417</code><button type="button" class="copy-btn" id="copy-sha" data-copy="777f2fd91d15a0bb8ada361c6a834c6c18745edb31d2c44171b63c0a62f5a417">复制</button></dd></div>
+            </dl>
+          </div>
+          <aside class="install-card">
+            <h3>安装步骤</h3>
+            <ol>
+              <li><span>1</span><div><strong>下载安装包</strong><p>点击左侧按钮下载 APK 到手机。</p></div></li>
+              <li><span>2</span><div><strong>允许安装未知应用</strong><p>在系统提示中允许浏览器或文件管理器安装应用。</p></div></li>
+              <li><span>3</span><div><strong>授予 root 权限</strong><p>打开应用后按引导授权 <code>su</code>，选择微信账号并开始只读导入。</p></div></li>
+            </ol>
+            <p class="install-tip">提示：当前安装包使用调试签名，仅用于 GitHub Releases 直接分发；正式上架前请替换为自有 release 签名。</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container faq-wrap">
+        <div class="section-head">
+          <p class="eyebrow eyebrow-dark"><span class="dot"></span>常见问题</p>
+          <h2>开始之前，你可能想知道</h2>
+        </div>
+        <div class="faq-list">
+          <details open>
+            <summary>微迹会上传我的聊天记录吗？</summary>
+            <p>不会。所有解密、索引与导出都在本机完成，聊天文本永不上传。媒体服务器为可选功能，只托管头像、图片、语音、视频等非文本资源，且可在设置中关闭或改为自建地址。</p>
+          </details>
+          <details>
+            <summary>为什么必须 root？</summary>
+            <p>微信的聊天数据库位于应用私有目录，普通应用无权读取。微迹通过 <code>su</code> 以只读方式复制数据库快照到应用自己的缓存目录，后续所有处理都在应用私有目录内进行，不会写入微信目录。</p>
+          </details>
+          <details>
+            <summary>GitHub 仓库为什么缺少解密代码？</summary>
+            <p>出于合规与安全考虑，数据库解密、口令派生与加密表情解码等实现不随开源仓库分发。仓库内置占位实现，克隆后仍可正常编译、运行界面与导出功能；官网安装包包含完整功能。</p>
+          </details>
+          <details>
+            <summary>导出文件保存在哪里？</summary>
+            <p>导出文件保存在系统「下载」目录下的 <code>WeTrace</code> 子目录（<code>Download/WeTrace</code>）。完成弹窗、导出历史与导出页都提供「在文件夹中打开」入口。</p>
+          </details>
+          <details>
+            <summary>支持哪些微信版本和系统？</summary>
+            <p>应用最低支持 Android 10（API 29），已在 OPPO / ColorOS 与微信 8.0.80 上完成端到端验证。微信版本更新可能改变数据库结构或媒体目录布局，如遇导入失败可先完全退出微信后重试。</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo.svg" alt="" width="32" height="32">
+        <div>
+          <strong>微迹 WeTrace</strong>
+          <p>把聊天记录，留在自己手里。</p>
+        </div>
+      </div>
+      <nav class="footer-nav" aria-label="页脚导航">
+        <a href="#features">功能</a>
+        <a href="#formats">导出</a>
+        <a href="#privacy">隐私</a>
+        <a href="#download">下载</a>
+        <a href="https://github.com/WenChunTech/WeTrace" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </nav>
+      <div class="footer-legal">
+        <p>© 2026 WeTrace. 本应用仅供备份与检索本人设备上的合法数据，请遵守当地法律法规及微信服务条款。</p>
+        <p>微迹与腾讯公司无关，微信为腾讯公司商标。</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/app.js" defer></script>
+</body>
+</html>

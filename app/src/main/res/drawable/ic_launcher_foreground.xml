@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 圆角对话气泡 -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M45,33 L63,33 A15,15 0 0 1 78,48 L78,53 A15,15 0 0 1 63,68 L51,68 L36,79 L40,68 L45,68 A15,15 0 0 1 30,53 L30,48 A15,15 0 0 1 45,33 Z" />
+    <!-- 三个轨迹点：把对话留下来 -->
+    <path
+        android:fillColor="#FF0F6B57"
+        android:pathData="M42,47.5 A3,3 0 1 1 41.99,47.5 Z M54,47.5 A3,3 0 1 1 53.99,47.5 Z M66,47.5 A3,3 0 1 1 65.99,47.5 Z" />
+    <!-- 右上角新芽 -->
+    <path
+        android:fillColor="#FFB8F1DD"
+        android:pathData="M72,28 C79,27 83,31 83,37 C77,38 73,34 72,28 Z" />
+</vector>
